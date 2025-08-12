@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aidil Zacky Armadhani - Curriculum Vitae</title>
+    <style>
+        /* Reset & Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            color: #333;
+            line-height: 1.6;
+            padding: 0;
+            margin: 0;
+        }
+        
+        /* Layout Container */
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 2rem;
+            background-color: white;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            margin-top: 2rem;
+            margin-bottom: 2rem;
+        }
+        
+        /* Header Styles */
+        header {
+            text-align: center;
+            margin-bottom: 2rem;
+            padding-bottom: 1rem;
+            border-bottom: 2px solid #4CAF50;
+        }
+        
+        h1 {
+            color: #2c3e50;
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        /* Navigation */
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            margin: 1.5rem 0;
+            background: #f8f9fa;
+            padding: 1rem;
+            border-radius: 8px;
+        }
+        
+        nav li {
+            margin: 0 1rem;
+        }
+        
+        nav a {
+            color: #4CAF50;
+            text-decoration: none;
+            font-weight: 600;
+            padding: 0.5rem 1rem;
+            transition: all 0.3s ease;
+            border-radius: 4px;
+        }
+        
+        nav a:hover {
+            background-color: #4CAF50;
+            color: white;
+        }
+        
+        /* Profile Section */
+        .profile {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            align-items: flex-start;
+            margin-bottom: 2rem;
+        }
+        
+        .profile-img {
+            flex: 1;
+            min-width: 300px;
+            text-align: center;
+        }
+        
+        .profile-img img {
+            width: 100%;
+            max-width: 300px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .profile-info {
+            flex: 2;
+            min-width: 300px;
+        }
+        
+        h2 {
+            color: #4CAF50;
+            margin-bottom: 1rem;
+            font-size: 1.8rem;
+        }
+        
+        h3 {
+            color: #2c3e50;
+            margin: 1.5rem 0 0.5rem;
+            font-size: 1.4rem;
+        }
+        
+        .title {
+            font-size: 1.2rem;
+            color: #7f8c8d;
+            margin-bottom: 1rem;
+        }
+        
+        /* Skills Table */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1rem 0;
+            background: #f8f9fa;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        
+        th, td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        th {
+            background-color: #4CAF50;
+            color: white;
+        }
+        
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+        
+        /* Portfolio Section */
+        .portfolio {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+        
+        .project {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .project:hover {
+            transform: translateY(-5px);
+        }
+        
+        .project img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        
+        .project-info {
+            padding: 1rem;
+        }
+        
+        .project-info h4 {
+            margin-bottom: 0.5rem;
+            color: #2c3e50;
+        }
+        
+        /* Contact Section */
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+        
+        .address-card {
+            background: #f8f9fa;
+            padding: 1.5rem;
+            border-radius: 8px;
+        }
+        
+        /* Responsive Adjustments */
+        @media (max-width: 768px) {
+            .profile {
+                flex-direction: column;
+            }
+            
+            .profile-img {
+                margin-bottom: 1.5rem;
+            }
+            
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            nav li {
+                margin: 0.5rem 0;
+            }
+        }
+        
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            margin-top: 2rem;
+            color: #7f8c8d;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Aidil Zacky Armadhani</h1>
+            <p class="title">Pemain Musik</p>
+        </header>
+        
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#portofolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        
+        <!-- About Section -->
+        <section id="about">
+            <div class="profile">
+                <div class="profile-img">
+                    <img src="4kuuuuu.jpg" alt="Profile photo of MARVALINO, a professional mobile developer wearing formal attire and smiling">
+                </div>
+                <div class="profile-info">
+                    <h2>About Me</h2>
+                    <p>
+                        Saya adalah seorang pemain musik yang terampil dan berpengalaman.
+Saya memiliki keahlian dalam menciptakan aransemen musik yang menarik dan menghibur, serta mampu menghadirkan pengalaman mendengarkan yang menyenangkan bagi para pendengar
+                    </p>
+                    
+                    
+                    
+        
+        <!-- Portfolio Section -->
+        <section id="portofolio">
+            <h2>Portfolio</h2>
+            <div class="portfolio">
+                <div class="project">
+                    <img src="membalong2.jpg" alt="Mobile app dashboard screenshot showing analytics and user statistics" width="300">
+                    
+                    <div class="project-info">
+                        <h4>🎤 Festival Musik Membalong
+📅 14 Oktober 2024
+🏆 Juara 2</h4>
+                        <p> Menjadi bagian dari festival ini memberiku banyak pengalaman baru dan kesempatan untuk belajar dari musisi-musisi muda lainnya.</p>
+                        <a href="#">View Details</a>
+                    </div>
+                </div>
+                
+                <div class="project">
+                    <img src="manggar1.jpg" alt="E-commerce app interface displaying product listings and shopping cart">
+                    <div class="project-info">
+                        <h4>🎶 Festival Musik Dispora Manggar
+📅 7 Desember 2024
+🏅 Harapan 1
+</h4>
+                        <p>Menjadi bagian dari festival ini memberiku banyak pengalaman baru dan kesempatan untuk belajar dari musisi-musisi muda lainnya.</p>
+                        <a href="#">View Details</a>
+                    </div>
+                </div>
+                
+                <div class="project">
+                    <img src="anug3.jpg" alt="Health tracking app showing workout progress and nutrition data">
+                    <div class="project-info">
+                        <h4>🎸 Expo Anugrah
+📅 20 Juni 2025
+🥉 Juara 3
+</h4>
+                        <p> Sebuah ajang bergengsi yang membuatku semakin percaya diri dalam menunjukkan kemampuan bermusik di depan publik.</p>
+                        <a href="#">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Contact Section -->
+        <section id="contact">
+            <h2>Contact</h2>
+            <div class="contact-info">
+                <div>
+                    <h3>Social Media</h3>
+                    <table>
+                        <tr>
+                            <th>Facebook</th>
+                            <td><a href="#">@madhanaid</a></td>
+                        </tr>
+                        <tr>
+                            <th>Instagram</th>
+                            <td><a href="#">@madhanaid</a></td>
+                        </tr>
+                        <tr>
+                            <th>Twitter</th>
+                            <td><a href="#">@madhanaid</a></td>
+                        </tr>
+                        <tr>
+                            <th>LinkedIn</th>
+                            <td><a href="#">@madhanaid</a></td>
+                        </tr>
+                    </table>
+                </div>
+                
+                <div class="address-card">
+                    <h3>Address</h3>
+                    <p><strong>Home Address:</strong><br>
+                    Tanjungpandan, Bangka Belitung,<br>
+                    Indonesia 013521</p>
+                    
+                    <p><strong>Office Address:</strong><br>
+                    Belitung Timur, Bangka Belitung,<br>
+                    Indonesia 013521</p>
+                </div>
+            </div>
+        </section>
+        
+        <footer>
+            <p>&copy; 2025 Aidil Zacky Armadhani. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>
+
+        
